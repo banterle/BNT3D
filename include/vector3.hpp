@@ -142,7 +142,7 @@ public:
      */
     VECTOR3 operator *(const float &a)const
     {
-        return VECTOR3(x*a, y*a, z*a);
+        return VECTOR3(x * a, y * a, z * a);
     }
     
     /**
