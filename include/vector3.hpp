@@ -477,6 +477,8 @@ public:
                 pOut->z = 1.0f;
             }
         }
+        
+        return pOut;
     }
     
     /**

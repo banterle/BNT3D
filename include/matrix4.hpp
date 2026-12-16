@@ -799,7 +799,7 @@ public:
     {
         Identity();
         
-        float d = zn - zf;
+        float d = zf - zn;
         
         if((w > 0.0f) && (h > 0.0f)) {
             data[0] = 2.0f / float(w);
@@ -807,8 +807,8 @@ public:
         }
         
         if (d > 0.0f) {
-            data[10] = 1.0f / d;
-            data[14] = zn / d;
+            data[10] = -1.0f / d;
+            data[14] = -zn / d;
         }
     }
 
