@@ -485,12 +485,16 @@ public:
      * @param v
      */
     INLINE void CreateOrthoNormalBase(VECTOR3 *u, VECTOR3 *v) const {
-        if ((x > y) && (x > z)) {
+        float ax = fabsf(x);
+        float ay = fabsf(y);
+        float az = fabsf(z);
+
+        if ((ax > ay) && (ax > az)) {
             v->x =   -y;
             v->y =    x;
             v->z = 0.0f;
         } else {
-            if (y > z) {
+            if (ay > az) {
                 v->x = 0.0f;
                 v->y =   -z;
                 v->z =    y;
